@@ -1,3 +1,13 @@
+# Build artifacts
+raytracer
+*.o
+/*.exe
+
+# Output
+out.png
+
+# VSCode
+.vscode/
 # Prerequisites
 *.d
 
